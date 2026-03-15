@@ -1,0 +1,13 @@
+mms_path_planning:
+  ros__parameters:
+    max_cone_range: 15.0       # metres — cones beyond this are discarded
+    midpoint_iterations: 3     # recursive midpoint refinement passes
+    publish_rate_hz: 20.0
+
+mms_motion_control:
+  ros__parameters:
+    lookahead_distance: 2.0    # pure pursuit lookahead (m)
+    max_speed: 5.0             # m/s
+    wheelbase: 1.53            # m
+    cmd_vel_topic: /cmd_vel
+    path_topic: /planned_path
